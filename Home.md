@@ -1,3 +1,5 @@
-Welcome to the Segmento.Api.Connector wiki!
+Добропожаловать на wiki Segmento.Api.Connector!
 
-[Описание объектной модели](https://github.com/wm-russia-software/Segmento.Api.Connector/wiki/Описание-объектной-модели)
+Документация:
+
+* [Описание объектной модели](https://github.com/wm-russia-software/Segmento.Api.Connector/wiki/Описание-объектной-модели)
