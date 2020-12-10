@@ -1,4 +1,4 @@
-Добропожаловать на wiki Segmento.Api.Connector!
+Добро пожаловать на wiki Segmento.Api.Connector!
 
 Документация:
 
